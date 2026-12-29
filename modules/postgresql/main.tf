@@ -15,6 +15,12 @@ resource "azurerm_postgresql_flexible_server" "postgres" {
   sku_name                      = var.sku_name
   public_network_access_enabled = true
   tags                          = var.tags
+
+  lifecycle {
+    ignore_changes = [
+      zone,
+    ]
+  }
 }
 
 resource "azurerm_postgresql_flexible_server_database" "db" {
