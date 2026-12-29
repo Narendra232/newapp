@@ -39,13 +39,13 @@ subnets = {
 vms = {
   frontend = {
     name       = "vm-preprod-frontend"
-    size       = "Standard_D2s_v5"
+    size       = "Standard_D2lds_v6"
     subnet_key = "frontend"
     zone       = "1"
   }
   backend = {
     name       = "vm-preprod-backend"
-    size       = "Standard_D2s_v5"
+    size       = "Standard_D2lds_v6"
     subnet_key = "backend"
     zone       = "3"
   }
